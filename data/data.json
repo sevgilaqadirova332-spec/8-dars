@@ -1,0 +1,39 @@
+
+    [
+    {
+        "id": "afede48c-2df0-4673-baa7-3859df244ecb",
+        "role": "admin",
+        "username": "shahriyor",
+        "email": "shahriyor05@gmail.com",
+        "password": "$2b$14$/P8o71JAUYOM3gOX5samjeEmguJDFbAjOeaaLRD8LNZ.UEAm3ZFAu"
+    },
+    {
+        "id": "a379048b-d5a8-4e16-a577-54f7baacbf3c",
+        "role": "superPuperAdmin",
+        "username": "sevgila",
+        "email": "sevgila@gmail.com",
+        "password": "$2b$14$ud11P/6QoDWSnxgs/.oqnOjpm6S77DH4mlY/X/pQwOnXwcfYUiSDy"
+    },
+    {
+        "id": "f47db7ea-f830-4d4f-8627-b84e46baeb0a",
+        "role": "user",
+        "username": "jasmina",
+        "email": "jasmina144gmail.com",
+        "password": "$2b$14$Dv7r7BPCoWzJ0So7wMb23O.qRL2FczyUKp4OZQKrZrxxoSTO0knz6"
+    },
+    {
+        "id": "42fea229-0406-4ff0-9655-1e0f596564c8",
+        "role": "user",
+        "username": "abror",
+        "email": "abrorbaltayev@gmail.com",
+        "password": "$2b$14$sPtsvG8y6Vx738G6mLvP4eRNG3KnHZafU/IVn52OVgU2eFOELX252"
+    },
+    {
+        "id": "d00b0731-3873-4e90-9824-a62e75233cb1",
+        "role": "user",
+        "username": "shoh",
+        "email": "shohjahonabdullayev@gmail.com",
+        "password": "$2b$14$ig487T6U/Vrk4rZxzsdBKO2.97f7WZicjrpsMO2dkK95yMKkUfUq6"
+    }
+
+]

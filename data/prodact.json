@@ -1,0 +1,18 @@
+[
+    {
+        "id": "cc0bb2f3-270e-4a36-8af3-2a0553ee8bb4",
+        "name": "yogurt",
+        "price": 25000
+       
+    },
+    {
+        "id": "7f361963-8bc4-483d-913c-90ec5e0a9c50",
+        "name": "chocolate",
+        "price": 72000
+    },
+    {
+        "id": "1d0ad248-e341-4506-9c62-95ebc489086f",
+        "name": "apple",
+        "price": 20000
+    }
+]
